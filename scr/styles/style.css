@@ -1,5 +1,8 @@
+/* =========================================
+   STYLE.CSS - Estilos das Secções da Página
+   ========================================= */
 
-/* navegacao */
+/* NAVEGAÇÃO */
 .navbar {
   max-width: 1200px;
   margin: 0 auto;
@@ -42,7 +45,7 @@
   object-fit: cover;
 }
 
-/* secao hero (pra eu nao me perder */
+/* HERO SECTION */
 .hero {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
@@ -71,7 +74,7 @@
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
-/* secao sobre */
+/* SECÇÃO SOBRE */
 .about-section {
   position: relative;
   padding: 60px 0 40px;
@@ -80,11 +83,12 @@
 .watermark {
   position: absolute;
   top: 50%;
-  right: -40px;
+  right: 4%;
   transform: translateY(-50%);
-  font-size: 16rem;
-  font-weight: 800;
-  color: rgba(255, 255, 255, 0.04);
+  width: 440px;
+  max-width: 65%;
+  height: auto;
+  opacity: 0.06;
   pointer-events: none;
   user-select: none;
   z-index: 0;
@@ -141,7 +145,7 @@
   margin: 70px auto 0;
 }
 
-/* menu pro banne tive que usar o mega brain aqui hein*/
+/* BANNER MENU */
 .menu-banner {
   position: relative;
   min-height: 440px;
@@ -185,7 +189,7 @@
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
 }
 
-/* secao das umas */
+/* SECÇÃO PERSONAGENS */
 .characters-section {
   padding: 80px 24px;
 }
@@ -261,7 +265,7 @@
   margin-top: 44px;
 }
 
-/* o rodape */
+/* RODAPÉ */
 .footer {
   background-color: var(--cream);
   color: var(--text-dark);
@@ -305,7 +309,7 @@
   color: #334155;
 }
 
-/* deixa responsivo pra outros dispositivos */
+/* RESPONSIVIDADE PARA TELEMÓVEIS E TABLETS */
 @media (max-width: 850px) {
   .navbar {
     flex-direction: column;

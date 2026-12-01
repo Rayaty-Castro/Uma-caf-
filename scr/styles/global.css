@@ -1,3 +1,6 @@
+/* =========================================
+   GLOBAL.CSS - Variáveis, Reset e Utilitários
+   ========================================= */
 
 :root {
   --bg-primary: #0f4c6c;
@@ -11,7 +14,7 @@
   --font-main: 'Plus Jakarta Sans', sans-serif;
 }
 
-/* reset*/
+/* Reset Básico */
 *,
 *::before,
 *::after {
