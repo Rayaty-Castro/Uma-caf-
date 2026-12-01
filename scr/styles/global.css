@@ -1,0 +1,88 @@
+
+:root {
+  --bg-primary: #0f4c6c;
+  --bg-card-footer: #16264c;
+  --cream: #f5e6cc;
+  --cream-hover: #ead3ac;
+  --text-white: #ffffff;
+  --text-muted: #cbd5e1;
+  --text-dark: #1e293b;
+  --accent-gold: #d4a373;
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* reset*/
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-primary);
+  color: var(--text-white);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Container Global */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Botões Globais */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  font-family: var(--font-main);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-outline {
+  border: 1px solid var(--cream);
+  color: var(--cream);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--cream);
+  color: var(--bg-primary);
+}
+
+.btn-cream {
+  background-color: var(--cream);
+  color: var(--text-dark);
+  border: 1px solid var(--cream);
+}
+
+.btn-cream:hover {
+  background-color: var(--cream-hover);
+}
